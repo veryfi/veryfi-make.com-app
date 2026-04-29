@@ -1,0 +1,28 @@
+.DS_Store
+Thumbs.db
+
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+*.log
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.secrets/*
+!.secrets/.gitkeep
+*.pem
+*.p12
+*.pfx
+*.key
+credentials.json
+
+# Editor and local tooling state
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.cursor/

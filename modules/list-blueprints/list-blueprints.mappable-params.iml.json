@@ -1,0 +1,14 @@
+[
+    {
+        "name": "limit",
+        "type": "uinteger",
+        "label": "Limit",
+        "help": "Maximum number of blueprints to emit. Defaults to 500.",
+        "required": false,
+        "default": 500,
+        "validate": {
+            "min": 1,
+            "max": 500
+        }
+    }
+]

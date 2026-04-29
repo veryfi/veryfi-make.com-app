@@ -1,0 +1,12 @@
+{
+    "url": "/api/v8/partner/blueprints/",
+    "method": "GET",
+    "response": {
+        "iterate": "{{body.blueprints}}",
+        "output": {
+            "label": "{{item.name}} ({{item.document_type}})",
+            "value": "{{item.name}}"
+        },
+        "limit": 500
+    }
+}

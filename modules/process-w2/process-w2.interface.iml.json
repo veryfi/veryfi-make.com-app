@@ -1,0 +1,81 @@
+[
+    { "name": "id", "type": "uinteger", "label": "W-2 ID" },
+    { "name": "external_id", "type": "text", "label": "External ID" },
+    { "name": "created_date", "type": "date", "label": "Created Date" },
+    { "name": "updated_date", "type": "date", "label": "Updated Date" },
+    { "name": "control_number", "type": "text", "label": "Control Number" },
+    { "name": "ein", "type": "text", "label": "Employer EIN" },
+    { "name": "employee_ssn", "type": "text", "label": "Employee SSN" },
+    { "name": "employee_name", "type": "text", "label": "Employee Name" },
+    { "name": "employee_address", "type": "text", "label": "Employee Address" },
+    { "name": "employer_name", "type": "text", "label": "Employer Name" },
+    { "name": "employer_address", "type": "text", "label": "Employer Address" },
+    { "name": "wages_other_comps", "type": "number", "label": "Wages, Tips & Other Comp" },
+    { "name": "federal_income_tax", "type": "number", "label": "Federal Income Tax" },
+    { "name": "ss_wages", "type": "number", "label": "Social Security Wages" },
+    { "name": "ss_tax", "type": "number", "label": "Social Security Tax" },
+    { "name": "medicare_wages", "type": "number", "label": "Medicare Wages" },
+    { "name": "medicare_tax", "type": "number", "label": "Medicare Tax" },
+    { "name": "ss_tips", "type": "number", "label": "Social Security Tips" },
+    { "name": "allocated_tips", "type": "number", "label": "Allocated Tips" },
+    { "name": "advance_eic_payment", "type": "number", "label": "Advance EIC Payment" },
+    { "name": "dependent_care_benefits", "type": "number", "label": "Dependent Care Benefits" },
+    { "name": "non_qualified_plans", "type": "number", "label": "Non-Qualified Plans" },
+    { "name": "field_12a_col1", "type": "text", "label": "Box 12a Code" },
+    { "name": "field_12a_col2", "type": "number", "label": "Box 12a Amount" },
+    { "name": "field_12b_col1", "type": "text", "label": "Box 12b Code" },
+    { "name": "field_12b_col2", "type": "number", "label": "Box 12b Amount" },
+    { "name": "field_12c_col1", "type": "text", "label": "Box 12c Code" },
+    { "name": "field_12c_col2", "type": "number", "label": "Box 12c Amount" },
+    { "name": "field_12d_col1", "type": "text", "label": "Box 12d Code" },
+    { "name": "field_12d_col2", "type": "number", "label": "Box 12d Amount" },
+    { "name": "is_13a", "type": "boolean", "label": "Box 13: Statutory Employee" },
+    { "name": "is_13b", "type": "boolean", "label": "Box 13: Retirement Plan" },
+    { "name": "is_13c", "type": "boolean", "label": "Box 13: Third-Party Sick Pay" },
+    { "name": "img_thumbnail_url", "type": "url", "label": "Thumbnail URL" },
+    { "name": "pdf_url", "type": "url", "label": "PDF URL" },
+    {
+        "name": "states",
+        "type": "array",
+        "label": "States",
+        "spec": [
+            { "name": "state", "type": "text", "label": "State" },
+            { "name": "employer_state_id", "type": "text", "label": "Employer State ID" },
+            { "name": "state_wages_tips", "type": "number", "label": "State Wages & Tips" },
+            { "name": "state_income_tax", "type": "number", "label": "State Income Tax" },
+            { "name": "local_wages_tips", "type": "number", "label": "Local Wages & Tips" },
+            { "name": "local_income_tax", "type": "number", "label": "Local Income Tax" },
+            { "name": "locality_name", "type": "text", "label": "Locality Name" }
+        ]
+    },
+    {
+        "name": "field_14_other",
+        "type": "array",
+        "label": "Box 14 (Other)",
+        "spec": [
+            { "name": "column_1", "type": "text", "label": "Description" },
+            { "name": "column_2", "type": "number", "label": "Amount" }
+        ]
+    },
+    {
+        "name": "meta",
+        "type": "collection",
+        "label": "Meta",
+        "spec": [
+            { "name": "external_id", "type": "text", "label": "External ID" },
+            { "name": "ocr_score", "type": "number", "label": "OCR Score" },
+            { "name": "model", "type": "text", "label": "Veryfi Model Version" },
+            { "name": "tags", "type": "array", "label": "Tags", "spec": { "type": "any" } },
+            {
+                "name": "pages",
+                "type": "array",
+                "label": "Pages",
+                "spec": [
+                    { "name": "ocr_score", "type": "number", "label": "Page OCR Score" },
+                    { "name": "width", "type": "uinteger", "label": "Width" },
+                    { "name": "height", "type": "uinteger", "label": "Height" }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,80 @@
+[
+    { "name": "id", "type": "uinteger", "label": "Check ID" },
+    { "name": "external_id", "type": "text", "label": "External ID" },
+    { "name": "created_date", "type": "date", "label": "Created Date" },
+    { "name": "updated_date", "type": "date", "label": "Updated Date" },
+    { "name": "amount", "type": "number", "label": "Amount" },
+    { "name": "amount_text", "type": "text", "label": "Amount Text" },
+    { "name": "bank_address", "type": "text", "label": "Bank Address" },
+    { "name": "bank_name", "type": "text", "label": "Bank Name" },
+    { "name": "fractional_routing_number", "type": "text", "label": "Fractional Routing Number" },
+    { "name": "routing_from_fractional", "type": "text", "label": "Routing Number (from fractional)" },
+    { "name": "check_number", "type": "text", "label": "Check Number" },
+    { "name": "date", "type": "date", "label": "Issue Date" },
+    { "name": "memo", "type": "text", "label": "Memo" },
+    { "name": "payer_address", "type": "text", "label": "Payer Address" },
+    { "name": "payer_name", "type": "text", "label": "Payer Name" },
+    { "name": "receiver_address", "type": "text", "label": "Receiver Address" },
+    { "name": "receiver_name", "type": "text", "label": "Receiver Name" },
+    { "name": "is_signed", "type": "boolean", "label": "Is Signed" },
+    { "name": "currency_code", "type": "text", "label": "Currency Code" },
+    { "name": "text", "type": "text", "label": "Raw OCR Text" },
+    { "name": "img_thumbnail_url", "type": "url", "label": "Thumbnail URL" },
+    { "name": "pdf_url", "type": "url", "label": "PDF URL" },
+    { "name": "custom_fields", "type": "any", "label": "Custom Fields" },
+    {
+        "name": "endorsement",
+        "type": "collection",
+        "label": "Endorsement",
+        "spec": [
+            { "name": "is_endorsed", "type": "boolean", "label": "Is Endorsed" },
+            { "name": "is_signed", "type": "boolean", "label": "Endorsement Is Signed" },
+            { "name": "is_mobile_or_remote_deposit_only", "type": "boolean", "label": "Mobile/Remote Deposit Only" },
+            {
+                "name": "mobile_or_remote_deposit",
+                "type": "collection",
+                "label": "Mobile/Remote Deposit",
+                "spec": [
+                    { "name": "checkbox", "type": "boolean", "label": "Checkbox" },
+                    { "name": "instructions", "type": "boolean", "label": "Instructions" }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "micr",
+        "type": "collection",
+        "label": "MICR",
+        "spec": [
+            { "name": "routing_number", "type": "text", "label": "Routing Number" },
+            { "name": "account_number", "type": "text", "label": "Account Number" },
+            { "name": "serial_number", "type": "text", "label": "Serial Number" },
+            { "name": "raw", "type": "text", "label": "Raw MICR Line" }
+        ]
+    },
+    {
+        "name": "meta",
+        "type": "collection",
+        "label": "Meta",
+        "spec": [
+            { "name": "external_id", "type": "text", "label": "External ID" },
+            { "name": "ocr_score", "type": "number", "label": "OCR Score" },
+            { "name": "model", "type": "text", "label": "Veryfi Model Version" },
+            { "name": "amount_text_value", "type": "number", "label": "Amount Text Value" },
+            { "name": "duplicates", "type": "array", "label": "Duplicates", "spec": { "type": "any" } },
+            { "name": "tags", "type": "array", "label": "Tags", "spec": { "type": "any" } },
+            {
+                "name": "pages",
+                "type": "array",
+                "label": "Pages",
+                "spec": [
+                    { "name": "ocr_score", "type": "number", "label": "Page OCR Score" },
+                    { "name": "width", "type": "uinteger", "label": "Width" },
+                    { "name": "height", "type": "uinteger", "label": "Height" },
+                    { "name": "is_front", "type": "boolean", "label": "Is Front Side" },
+                    { "name": "tiff_url", "type": "url", "label": "TIFF URL" }
+                ]
+            }
+        ]
+    }
+]

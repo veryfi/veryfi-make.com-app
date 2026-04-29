@@ -1,0 +1,26 @@
+[
+    {
+        "name": "clientId",
+        "type": "text",
+        "label": "Client ID",
+        "help": "Your Veryfi **CLIENT ID**. Find it on the [Keys page](https://app.veryfi.com/api/settings/keys/) in your Veryfi account.",
+        "required": true,
+        "editable": true
+    },
+    {
+        "name": "username",
+        "type": "text",
+        "label": "Username",
+        "help": "Your Veryfi **USERNAME**. This is only used in the Veryfi authorization header (not as a domain). Find it on the [Keys page](https://app.veryfi.com/api/settings/keys/).",
+        "required": true,
+        "editable": true
+    },
+    {
+        "name": "apiKey",
+        "type": "password",
+        "label": "API Key",
+        "help": "Your Veryfi **API KEY**. Find it on the [Keys page](https://app.veryfi.com/api/settings/keys/). Stored encrypted by Make and never logged.",
+        "required": true,
+        "editable": true
+    }
+]

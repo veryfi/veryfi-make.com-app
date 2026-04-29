@@ -1,0 +1,26 @@
+[
+    {
+        "name": "file_name",
+        "type": "filename",
+        "label": "File name",
+        "help": "Optional file name. Auto-mapped from upstream file modules.",
+        "semantic": "file:name",
+        "required": false
+    },
+    {
+        "name": "file_data",
+        "type": "buffer",
+        "label": "File",
+        "help": "The document to extract (PDF, JPEG, PNG, TIFF). **Reminder: do not transmit Sensitive Personal Data through scenarios you are not authorized to handle.**",
+        "semantic": "file:data",
+        "required": true
+    },
+    {
+        "name": "blueprint_name",
+        "type": "select",
+        "label": "Document Type (Blueprint)",
+        "help": "The Veryfi blueprint that describes how to extract this document. The list is loaded from `GET /api/v8/partner/blueprints/` for the connected account.",
+        "required": true,
+        "options": "rpc://listBlueprints"
+    }
+]

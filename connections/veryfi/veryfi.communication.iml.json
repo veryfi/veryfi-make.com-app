@@ -1,0 +1,27 @@
+{
+    "url": "https://api.veryfi.com/api/v8/partner/documents/schema/",
+    "method": "GET",
+    "headers": {
+        "CLIENT-ID": "{{parameters.clientId}}",
+        "Authorization": "apikey {{parameters.username}}:{{parameters.apiKey}}",
+        "Accept": "application/json"
+    },
+    "response": {
+        "valid": "{{statusCode === 200}}",
+        "error": {
+            "401": "Invalid Veryfi credentials. Double-check CLIENT ID, USERNAME, and API KEY on https://app.veryfi.com/api/settings/keys/.",
+            "403": "Veryfi rejected the request. Confirm your API key has access to the Partner API.",
+            "message": "[{{statusCode}}] {{ifempty(body.error, ifempty(body.message, 'Veryfi connection test failed.'))}}"
+        },
+        "metadata": {
+            "type": "text",
+            "value": "{{parameters.username}}"
+        }
+    },
+    "log": {
+        "sanitize": [
+            "request.headers.authorization",
+            "request.headers.client-id"
+        ]
+    }
+}

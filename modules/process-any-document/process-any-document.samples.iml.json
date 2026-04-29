@@ -1,0 +1,15 @@
+{
+    "id": 6617710,
+    "external_id": null,
+    "created_date": "2025-08-01 21:40:36",
+    "updated_date": "2025-08-01 21:40:36",
+    "blueprint_name": "us_driver_license",
+    "template_name": "us_driver_license",
+    "img_thumbnail_url": "https://scdn.veryfi.com/other-documents/.../thumbnail.jpg",
+    "pdf_url": "https://scdn.veryfi.com/other-documents/.../document.pdf",
+    "meta": {
+        "external_id": null,
+        "tags": [],
+        "pages": [{ "ocr_score": 0.931, "width": 602, "height": 385 }]
+    }
+}

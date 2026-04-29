@@ -1,0 +1,11 @@
+[
+    {
+        "name": "document_type",
+        "type": "collection",
+        "label": "Document Type",
+        "spec": [
+            { "name": "value", "type": "text", "label": "Predicted Document Type" },
+            { "name": "score", "type": "number", "label": "Confidence Score" }
+        ]
+    }
+]

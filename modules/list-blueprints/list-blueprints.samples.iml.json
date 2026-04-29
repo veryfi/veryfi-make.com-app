@@ -1,0 +1,5 @@
+{
+    "name": "us_driver_license",
+    "document_type": "driver_license",
+    "description": "Extracts data from US driver licenses."
+}

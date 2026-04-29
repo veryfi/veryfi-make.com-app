@@ -1,0 +1,26 @@
+[
+    {
+        "name": "file_name",
+        "type": "filename",
+        "label": "File name",
+        "help": "Optional file name. If a previous module supplies one (Download a file, Google Drive, Dropbox, HTTP, etc.), it is auto-mapped here.",
+        "semantic": "file:name",
+        "required": false
+    },
+    {
+        "name": "file_data",
+        "type": "buffer",
+        "label": "File",
+        "help": "The invoice to extract (PDF, JPEG, PNG, TIFF). Make passes the binary buffer; the module base64-encodes it before calling Veryfi. **Reminder: do not transmit Sensitive Personal Data through scenarios you are not authorized to handle.**",
+        "semantic": "file:data",
+        "required": true
+    },
+    {
+        "name": "confidence_details",
+        "type": "boolean",
+        "label": "Confidence Details",
+        "help": "If enabled, Veryfi returns each extracted field as `{ value, score, ocr_score }`. Use the `transformConfidence(...)` IML helper to flatten the response if you prefer the Zapier-style `field`, `field__score`, `field__ocr_score` shape.",
+        "required": false,
+        "default": false
+    }
+]

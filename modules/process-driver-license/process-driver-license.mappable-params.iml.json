@@ -1,0 +1,18 @@
+[
+    {
+        "name": "file_name",
+        "type": "filename",
+        "label": "File name",
+        "help": "Optional file name. Auto-mapped from upstream file modules.",
+        "semantic": "file:name",
+        "required": false
+    },
+    {
+        "name": "file_data",
+        "type": "buffer",
+        "label": "File",
+        "help": "The driver license image to extract (PDF, JPEG, PNG, TIFF). **Reminder: driver licenses contain Sensitive Personal Data; route them through scenarios you are authorized to operate.**",
+        "semantic": "file:data",
+        "required": true
+    }
+]

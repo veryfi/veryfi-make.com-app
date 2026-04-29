@@ -1,0 +1,326 @@
+{
+    "fileVersion": 1,
+    "generalCodeFiles": {
+        "base": "general/base.iml.json",
+        "common": null,
+        "readme": "readme.md",
+        "groups": null
+    },
+    "components": {
+        "connection": {
+            "veryfi": {
+                "label": "Veryfi",
+                "connectionType": "basic",
+                "codeFiles": {
+                    "communication": "connections/veryfi/veryfi.communication.iml.json",
+                    "params": "connections/veryfi/veryfi.params.iml.json",
+                    "common": null
+                }
+            }
+        },
+        "module": {
+            "processInvoice": {
+                "label": "Extract Data From Invoice",
+                "description": "Submits an invoice to Veryfi and returns the extracted structured data.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/process-invoice/process-invoice.communication.iml.json",
+                    "staticParams": "modules/process-invoice/process-invoice.static-params.iml.json",
+                    "mappableParams": "modules/process-invoice/process-invoice.mappable-params.iml.json",
+                    "interface": "modules/process-invoice/process-invoice.interface.iml.json",
+                    "samples": "modules/process-invoice/process-invoice.samples.iml.json",
+                    "scope": "modules/process-invoice/process-invoice.scope.iml.json"
+                }
+            },
+            "processReceipt": {
+                "label": "Extract Data From Receipt",
+                "description": "Submits a receipt to Veryfi and returns the extracted structured data.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/process-receipt/process-receipt.communication.iml.json",
+                    "staticParams": "modules/process-receipt/process-receipt.static-params.iml.json",
+                    "mappableParams": "modules/process-receipt/process-receipt.mappable-params.iml.json",
+                    "interface": "modules/process-receipt/process-receipt.interface.iml.json",
+                    "samples": "modules/process-receipt/process-receipt.samples.iml.json",
+                    "scope": "modules/process-receipt/process-receipt.scope.iml.json"
+                }
+            },
+            "processCheck": {
+                "label": "Extract Data From Check",
+                "description": "Submits a bank check to Veryfi and returns the extracted structured data.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/process-check/process-check.communication.iml.json",
+                    "staticParams": "modules/process-check/process-check.static-params.iml.json",
+                    "mappableParams": "modules/process-check/process-check.mappable-params.iml.json",
+                    "interface": "modules/process-check/process-check.interface.iml.json",
+                    "samples": "modules/process-check/process-check.samples.iml.json",
+                    "scope": "modules/process-check/process-check.scope.iml.json"
+                }
+            },
+            "processBankStatement": {
+                "label": "Extract Data From Bank Statement",
+                "description": "Submits a bank statement to Veryfi and returns the extracted accounts, transactions, and metadata.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/process-bank-statement/process-bank-statement.communication.iml.json",
+                    "staticParams": "modules/process-bank-statement/process-bank-statement.static-params.iml.json",
+                    "mappableParams": "modules/process-bank-statement/process-bank-statement.mappable-params.iml.json",
+                    "interface": "modules/process-bank-statement/process-bank-statement.interface.iml.json",
+                    "samples": "modules/process-bank-statement/process-bank-statement.samples.iml.json",
+                    "scope": "modules/process-bank-statement/process-bank-statement.scope.iml.json"
+                }
+            },
+            "processW9": {
+                "label": "Extract Data From W-9",
+                "description": "Submits an IRS Form W-9 to Veryfi and returns the extracted structured data.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/process-w9/process-w9.communication.iml.json",
+                    "staticParams": "modules/process-w9/process-w9.static-params.iml.json",
+                    "mappableParams": "modules/process-w9/process-w9.mappable-params.iml.json",
+                    "interface": "modules/process-w9/process-w9.interface.iml.json",
+                    "samples": "modules/process-w9/process-w9.samples.iml.json",
+                    "scope": "modules/process-w9/process-w9.scope.iml.json"
+                }
+            },
+            "processW2": {
+                "label": "Extract Data From W-2",
+                "description": "Submits an IRS Form W-2 to Veryfi and returns the extracted structured data.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/process-w2/process-w2.communication.iml.json",
+                    "staticParams": "modules/process-w2/process-w2.static-params.iml.json",
+                    "mappableParams": "modules/process-w2/process-w2.mappable-params.iml.json",
+                    "interface": "modules/process-w2/process-w2.interface.iml.json",
+                    "samples": "modules/process-w2/process-w2.samples.iml.json",
+                    "scope": "modules/process-w2/process-w2.scope.iml.json"
+                }
+            },
+            "processDriverLicense": {
+                "label": "Extract Data From Driver License",
+                "description": "Submits a US driver license image to Veryfi using the us_driver_license blueprint.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/process-driver-license/process-driver-license.communication.iml.json",
+                    "staticParams": "modules/process-driver-license/process-driver-license.static-params.iml.json",
+                    "mappableParams": "modules/process-driver-license/process-driver-license.mappable-params.iml.json",
+                    "interface": "modules/process-driver-license/process-driver-license.interface.iml.json",
+                    "samples": "modules/process-driver-license/process-driver-license.samples.iml.json",
+                    "scope": "modules/process-driver-license/process-driver-license.scope.iml.json"
+                }
+            },
+            "processPassport": {
+                "label": "Extract Data From Passport",
+                "description": "Submits a passport image to Veryfi using the passport blueprint.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/process-passport/process-passport.communication.iml.json",
+                    "staticParams": "modules/process-passport/process-passport.static-params.iml.json",
+                    "mappableParams": "modules/process-passport/process-passport.mappable-params.iml.json",
+                    "interface": "modules/process-passport/process-passport.interface.iml.json",
+                    "samples": "modules/process-passport/process-passport.samples.iml.json",
+                    "scope": "modules/process-passport/process-passport.scope.iml.json"
+                }
+            },
+            "processAnyDocument": {
+                "label": "Extract Data From Any Document",
+                "description": "Submits a document to Veryfi using a blueprint of your choice (utility bill, ID card, custom blueprint, etc.).",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/process-any-document/process-any-document.communication.iml.json",
+                    "staticParams": "modules/process-any-document/process-any-document.static-params.iml.json",
+                    "mappableParams": "modules/process-any-document/process-any-document.mappable-params.iml.json",
+                    "interface": "modules/process-any-document/process-any-document.interface.iml.json",
+                    "samples": "modules/process-any-document/process-any-document.samples.iml.json",
+                    "scope": "modules/process-any-document/process-any-document.scope.iml.json"
+                }
+            },
+            "classifyDocument": {
+                "label": "Classify Document",
+                "description": "Classifies a document into one of Veryfi's document types (or your own list).",
+                "moduleType": "action",
+                "actionCrud": "read",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/classify-document/classify-document.communication.iml.json",
+                    "staticParams": "modules/classify-document/classify-document.static-params.iml.json",
+                    "mappableParams": "modules/classify-document/classify-document.mappable-params.iml.json",
+                    "interface": "modules/classify-document/classify-document.interface.iml.json",
+                    "samples": "modules/classify-document/classify-document.samples.iml.json",
+                    "scope": "modules/classify-document/classify-document.scope.iml.json"
+                }
+            },
+            "listBlueprints": {
+                "label": "List Blueprints (internal helper)",
+                "description": "Internal helper. Used by 'Extract Data From Any Document' to populate its blueprint dropdown via the listBlueprints RPC. You don't typically need to call this directly.",
+                "moduleType": "search",
+                "actionCrud": "read",
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/list-blueprints/list-blueprints.communication.iml.json",
+                    "staticParams": "modules/list-blueprints/list-blueprints.static-params.iml.json",
+                    "mappableParams": "modules/list-blueprints/list-blueprints.mappable-params.iml.json",
+                    "interface": "modules/list-blueprints/list-blueprints.interface.iml.json",
+                    "samples": "modules/list-blueprints/list-blueprints.samples.iml.json",
+                    "scope": "modules/list-blueprints/list-blueprints.scope.iml.json"
+                }
+            },
+            "makeApiCall": {
+                "label": "Make an API call",
+                "description": "Performs an arbitrary authorized API call.",
+                "moduleType": "universal",
+                "actionCrud": null,
+                "connection": "veryfi",
+                "altConnection": null,
+                "webhook": null,
+                "codeFiles": {
+                    "communication": "modules/make-api-call/make-api-call.communication.iml.json",
+                    "staticParams": "modules/make-api-call/make-api-call.static-params.iml.json",
+                    "mappableParams": "modules/make-api-call/make-api-call.mappable-params.iml.json",
+                    "interface": "modules/make-api-call/make-api-call.interface.iml.json",
+                    "samples": "modules/make-api-call/make-api-call.samples.iml.json",
+                    "scope": "modules/make-api-call/make-api-call.scope.iml.json"
+                }
+            }
+        },
+        "rpc": {
+            "listBlueprints": {
+                "label": "List Blueprints",
+                "codeFiles": {
+                    "communication": "rpcs/list-blueprints/list-blueprints.communication.iml.json",
+                    "params": "rpcs/list-blueprints/list-blueprints.params.iml.json"
+                }
+            }
+        },
+        "function": {
+            "transformConfidence": {
+                "codeFiles": {
+                    "code": "functions/transform-confidence/transform-confidence.code.js",
+                    "test": "functions/transform-confidence/transform-confidence.test.js"
+                }
+            }
+        },
+        "webhook": {}
+    },
+    "origins": [
+        {
+            "label": "Origin",
+            "baseUrl": "https://us2.make.com/api",
+            "appId": "veryfi-vcestx",
+            "appVersion": 1,
+            "apikeyFile": ".secrets/apikey",
+            "idMapping": {
+                "connection": [
+                    {
+                        "local": "veryfi",
+                        "remote": "veryfi-vcestx"
+                    }
+                ],
+                "module": [
+                    {
+                        "local": "processInvoice",
+                        "remote": "processInvoice"
+                    },
+                    {
+                        "local": "processReceipt",
+                        "remote": "processReceipt"
+                    },
+                    {
+                        "local": "processCheck",
+                        "remote": "processCheck"
+                    },
+                    {
+                        "local": "processBankStatement",
+                        "remote": "processBankStatement"
+                    },
+                    {
+                        "local": "processW9",
+                        "remote": "processW9"
+                    },
+                    {
+                        "local": "processW2",
+                        "remote": "processW2"
+                    },
+                    {
+                        "local": "processDriverLicense",
+                        "remote": "processDriverLicense"
+                    },
+                    {
+                        "local": "processPassport",
+                        "remote": "processPassport"
+                    },
+                    {
+                        "local": "processAnyDocument",
+                        "remote": "processAnyDocument"
+                    },
+                    {
+                        "local": "classifyDocument",
+                        "remote": "classifyDocument"
+                    },
+                    {
+                        "local": "listBlueprints",
+                        "remote": "listBlueprints"
+                    },
+                    {
+                        "local": "makeApiCall",
+                        "remote": "makeApiCall"
+                    }
+                ],
+                "function": [
+                    {
+                        "local": "transformConfidence",
+                        "remote": null
+                    }
+                ],
+                "rpc": [
+                    {
+                        "local": "listBlueprints",
+                        "remote": "listBlueprints"
+                    }
+                ],
+                "webhook": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+[
+    { "name": "id", "type": "uinteger", "label": "W-9 ID" },
+    { "name": "external_id", "type": "text", "label": "External ID" },
+    { "name": "created_date", "type": "date", "label": "Created Date" },
+    { "name": "updated_date", "type": "date", "label": "Updated Date" },
+    { "name": "name", "type": "text", "label": "Name" },
+    { "name": "business_name", "type": "text", "label": "Business Name" },
+    { "name": "ein", "type": "text", "label": "EIN" },
+    { "name": "ssn", "type": "text", "label": "SSN" },
+    { "name": "address1", "type": "text", "label": "Address 1" },
+    { "name": "address2", "type": "text", "label": "Address 2" },
+    { "name": "account_numbers", "type": "text", "label": "Account Numbers" },
+    { "name": "exempt_payee_code", "type": "text", "label": "Exempt Payee Code" },
+    { "name": "exemption", "type": "text", "label": "Exemption" },
+    { "name": "individual", "type": "boolean", "label": "Is Individual" },
+    { "name": "c_corp", "type": "boolean", "label": "Is C Corp" },
+    { "name": "s_corp", "type": "boolean", "label": "Is S Corp" },
+    { "name": "partnership", "type": "boolean", "label": "Is Partnership" },
+    { "name": "trust_estate", "type": "boolean", "label": "Is Trust/Estate" },
+    { "name": "llc", "type": "boolean", "label": "Is LLC" },
+    { "name": "llc_type", "type": "text", "label": "LLC Type" },
+    { "name": "other", "type": "boolean", "label": "Is Other" },
+    { "name": "other_description", "type": "text", "label": "Other Description" },
+    { "name": "3b_foreign", "type": "boolean", "label": "Is 3b Foreign" },
+    { "name": "requester", "type": "text", "label": "Requester" },
+    { "name": "signature", "type": "boolean", "label": "Is Signed" },
+    { "name": "signature_date", "type": "date", "label": "Signature Date" },
+    { "name": "text", "type": "text", "label": "Raw OCR Text" },
+    { "name": "img_thumbnail_url", "type": "url", "label": "Thumbnail URL" },
+    { "name": "pdf_url", "type": "url", "label": "PDF URL" },
+    { "name": "parsed_address", "type": "any", "label": "Parsed Address" },
+    {
+        "name": "meta",
+        "type": "collection",
+        "label": "Meta",
+        "spec": [
+            { "name": "external_id", "type": "text", "label": "External ID" },
+            { "name": "ocr_score", "type": "number", "label": "OCR Score" },
+            { "name": "model", "type": "text", "label": "Veryfi Model Version" },
+            { "name": "tags", "type": "array", "label": "Tags", "spec": { "type": "any" } },
+            {
+                "name": "pages",
+                "type": "array",
+                "label": "Pages",
+                "spec": [
+                    { "name": "ocr_score", "type": "number", "label": "Page OCR Score" },
+                    { "name": "width", "type": "uinteger", "label": "Width" },
+                    { "name": "height", "type": "uinteger", "label": "Height" }
+                ]
+            }
+        ]
+    }
+]

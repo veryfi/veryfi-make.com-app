@@ -1,0 +1,31 @@
+{
+    "id": 6617874,
+    "external_id": null,
+    "created_date": "2025-08-01 21:46:12",
+    "updated_date": "2025-08-01 21:46:12",
+    "blueprint_name": "passport",
+    "template_name": "passport",
+    "passport_country": "United States of America",
+    "passport_country_code": "USA",
+    "passport_number": "REDACTED",
+    "passport_type": "P",
+    "passport_mrz": "REDACTED",
+    "date_of_issue": "2013-12-06",
+    "expiration_date": "2018-12-05",
+    "place_of_issue": "United States Department of State",
+    "person": {
+        "first_name": "Sample",
+        "last_name": "Traveler",
+        "sex": "F",
+        "nationality": "United States of America",
+        "date_of_birth": "1970-01-01",
+        "place_of_birth": "Sample City, U.S.A."
+    },
+    "img_thumbnail_url": "https://scdn.veryfi.com/other-documents/.../thumbnail.png",
+    "pdf_url": "https://scdn.veryfi.com/other-documents/.../passport.pdf",
+    "meta": {
+        "external_id": null,
+        "tags": [],
+        "pages": [{ "ocr_score": 0.881, "width": 537, "height": 753 }]
+    }
+}

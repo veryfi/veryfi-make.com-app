@@ -1,0 +1,50 @@
+[
+    { "name": "id", "type": "uinteger", "label": "Document ID" },
+    { "name": "external_id", "type": "text", "label": "External ID" },
+    { "name": "created_date", "type": "date", "label": "Created Date" },
+    { "name": "updated_date", "type": "date", "label": "Updated Date" },
+    { "name": "blueprint_name", "type": "text", "label": "Blueprint Name" },
+    { "name": "template_name", "type": "text", "label": "Template Name" },
+    { "name": "passport_country", "type": "text", "label": "Country" },
+    { "name": "passport_country_code", "type": "text", "label": "Country Code" },
+    { "name": "passport_number", "type": "text", "label": "Passport Number" },
+    { "name": "passport_type", "type": "text", "label": "Passport Type" },
+    { "name": "passport_mrz", "type": "text", "label": "MRZ" },
+    { "name": "date_of_issue", "type": "date", "label": "Date of Issue" },
+    { "name": "expiration_date", "type": "date", "label": "Expiration Date" },
+    { "name": "place_of_issue", "type": "text", "label": "Place of Issue" },
+    {
+        "name": "person",
+        "type": "collection",
+        "label": "Person",
+        "spec": [
+            { "name": "first_name", "type": "text", "label": "First Name" },
+            { "name": "last_name", "type": "text", "label": "Last Name" },
+            { "name": "sex", "type": "text", "label": "Sex" },
+            { "name": "nationality", "type": "text", "label": "Nationality" },
+            { "name": "date_of_birth", "type": "date", "label": "Date of Birth" },
+            { "name": "place_of_birth", "type": "text", "label": "Place of Birth" }
+        ]
+    },
+    { "name": "img_thumbnail_url", "type": "url", "label": "Thumbnail URL" },
+    { "name": "pdf_url", "type": "url", "label": "PDF URL" },
+    {
+        "name": "meta",
+        "type": "collection",
+        "label": "Meta",
+        "spec": [
+            { "name": "external_id", "type": "text", "label": "External ID" },
+            { "name": "tags", "type": "array", "label": "Tags", "spec": { "type": "any" } },
+            {
+                "name": "pages",
+                "type": "array",
+                "label": "Pages",
+                "spec": [
+                    { "name": "ocr_score", "type": "number", "label": "Page OCR Score" },
+                    { "name": "width", "type": "uinteger", "label": "Width" },
+                    { "name": "height", "type": "uinteger", "label": "Height" }
+                ]
+            }
+        ]
+    }
+]

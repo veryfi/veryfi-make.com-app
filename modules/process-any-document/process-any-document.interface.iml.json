@@ -1,0 +1,29 @@
+[
+    { "name": "id", "type": "uinteger", "label": "Document ID" },
+    { "name": "external_id", "type": "text", "label": "External ID" },
+    { "name": "created_date", "type": "date", "label": "Created Date" },
+    { "name": "updated_date", "type": "date", "label": "Updated Date" },
+    { "name": "blueprint_name", "type": "text", "label": "Blueprint Name" },
+    { "name": "template_name", "type": "text", "label": "Template Name" },
+    { "name": "img_thumbnail_url", "type": "url", "label": "Thumbnail URL" },
+    { "name": "pdf_url", "type": "url", "label": "PDF URL" },
+    {
+        "name": "meta",
+        "type": "collection",
+        "label": "Meta",
+        "spec": [
+            { "name": "external_id", "type": "text", "label": "External ID" },
+            { "name": "tags", "type": "array", "label": "Tags", "spec": { "type": "any" } },
+            {
+                "name": "pages",
+                "type": "array",
+                "label": "Pages",
+                "spec": [
+                    { "name": "ocr_score", "type": "number", "label": "Page OCR Score" },
+                    { "name": "width", "type": "uinteger", "label": "Width" },
+                    { "name": "height", "type": "uinteger", "label": "Height" }
+                ]
+            }
+        ]
+    }
+]

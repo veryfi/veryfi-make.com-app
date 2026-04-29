@@ -1,0 +1,29 @@
+[
+    {
+        "name": "file_name",
+        "type": "filename",
+        "label": "File name",
+        "help": "Optional file name. Auto-mapped from upstream file modules.",
+        "semantic": "file:name",
+        "required": false
+    },
+    {
+        "name": "file_data",
+        "type": "buffer",
+        "label": "File",
+        "help": "The document to classify (PDF, JPEG, PNG, TIFF). **Reminder: do not transmit Sensitive Personal Data through scenarios you are not authorized to handle.**",
+        "semantic": "file:data",
+        "required": true
+    },
+    {
+        "name": "document_types",
+        "type": "array",
+        "label": "Document Types (optional)",
+        "help": "Optional. Provide a custom list of possible document types to classify against. If left empty, Veryfi uses its default set: `receipt`, `invoice`, `purchase_order`, `w9`, `statement`, `check`, `packing_slip`, `contract`, `w8`, `remittance_advice`, `bank_statement`, `credit_note`, `w2`, `other`.",
+        "required": false,
+        "spec": {
+            "type": "text",
+            "label": "Document type"
+        }
+    }
+]

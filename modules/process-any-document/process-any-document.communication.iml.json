@@ -1,0 +1,15 @@
+{
+    "url": "/api/v8/partner/any-documents/",
+    "method": "POST",
+    "headers": {
+        "Content-Type": "application/json"
+    },
+    "body": {
+        "file_name": "{{ifempty(parameters.file_name, undefined)}}",
+        "file_data": "{{base64(parameters.file_data)}}",
+        "blueprint_name": "{{parameters.blueprint_name}}"
+    },
+    "response": {
+        "output": "{{body}}"
+    }
+}

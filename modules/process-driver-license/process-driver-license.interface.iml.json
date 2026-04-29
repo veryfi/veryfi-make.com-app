@@ -1,0 +1,42 @@
+[
+    { "name": "id", "type": "uinteger", "label": "Document ID" },
+    { "name": "external_id", "type": "text", "label": "External ID" },
+    { "name": "created_date", "type": "date", "label": "Created Date" },
+    { "name": "updated_date", "type": "date", "label": "Updated Date" },
+    { "name": "blueprint_name", "type": "text", "label": "Blueprint Name" },
+    { "name": "template_name", "type": "text", "label": "Template Name" },
+    { "name": "first_name", "type": "text", "label": "First Name" },
+    { "name": "last_name", "type": "text", "label": "Last Name" },
+    { "name": "address", "type": "text", "label": "Address" },
+    { "name": "birth_date", "type": "date", "label": "Date of Birth" },
+    { "name": "expiration_date", "type": "date", "label": "Expiration Date" },
+    { "name": "issue_date", "type": "date", "label": "Issue Date" },
+    { "name": "license_class", "type": "text", "label": "License Class" },
+    { "name": "license_number", "type": "text", "label": "License Number" },
+    { "name": "sex", "type": "text", "label": "Sex" },
+    { "name": "state", "type": "text", "label": "State" },
+    { "name": "eyes_color", "type": "text", "label": "Eye Color" },
+    { "name": "height", "type": "text", "label": "Height" },
+    { "name": "weight", "type": "text", "label": "Weight" },
+    { "name": "img_thumbnail_url", "type": "url", "label": "Thumbnail URL" },
+    { "name": "pdf_url", "type": "url", "label": "PDF URL" },
+    {
+        "name": "meta",
+        "type": "collection",
+        "label": "Meta",
+        "spec": [
+            { "name": "external_id", "type": "text", "label": "External ID" },
+            { "name": "tags", "type": "array", "label": "Tags", "spec": { "type": "any" } },
+            {
+                "name": "pages",
+                "type": "array",
+                "label": "Pages",
+                "spec": [
+                    { "name": "ocr_score", "type": "number", "label": "Page OCR Score" },
+                    { "name": "width", "type": "uinteger", "label": "Width" },
+                    { "name": "height", "type": "uinteger", "label": "Height" }
+                ]
+            }
+        ]
+    }
+]

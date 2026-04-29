@@ -1,0 +1,26 @@
+[
+    {
+        "name": "file_name",
+        "type": "filename",
+        "label": "File name",
+        "help": "Optional file name. Auto-mapped from upstream file modules.",
+        "semantic": "file:name",
+        "required": false
+    },
+    {
+        "name": "file_data",
+        "type": "buffer",
+        "label": "File",
+        "help": "The bank statement to extract (PDF, JPEG, PNG, TIFF). **Reminder: bank statements contain Sensitive Personal Data; route them through scenarios you are authorized to operate.**",
+        "semantic": "file:data",
+        "required": true
+    },
+    {
+        "name": "confidence_details",
+        "type": "boolean",
+        "label": "Confidence Details",
+        "help": "If enabled, Veryfi returns each extracted field as `{ value, score, ocr_score }`. Use the `transformConfidence(...)` IML helper to flatten if needed.",
+        "required": false,
+        "default": false
+    }
+]

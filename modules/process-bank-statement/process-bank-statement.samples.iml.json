@@ -1,0 +1,70 @@
+{
+    "id": 6616578,
+    "external_id": null,
+    "created_date": "2025-08-01 21:01:44",
+    "updated_date": "2025-08-01 21:01:45",
+    "account_holder_address": "123 Sample Street\nSample City, CA 90000",
+    "account_holder_name": "Sample Account Holder",
+    "account_number": "REDACTED",
+    "account_type": "CURRENT ACCOUNT",
+    "account_vat_number": null,
+    "bank_address": "The Mound, Edinburgh EH1 1YZ.",
+    "bank_name": "Royal Bank of Scotland Plc.",
+    "bank_vat_number": null,
+    "bank_website": null,
+    "beginning_balance": 1803.9,
+    "ending_balance": 300.2,
+    "currency_code": "GBP",
+    "due_date": null,
+    "iban_number": "REDACTED",
+    "minimum_due": null,
+    "period_start_date": "2023-10-22",
+    "period_end_date": "2023-12-21",
+    "routing_number": "REDACTED",
+    "statement_date": "2023-12-21",
+    "statement_number": null,
+    "swift": "RBOSGB2L",
+    "img_thumbnail_url": "https://scdn.veryfi.com/bank_statements/.../thumbnail.png",
+    "pdf_url": "https://scdn.veryfi.com/bank_statements/.../statement.pdf",
+    "account_numbers": ["REDACTED"],
+    "routing_numbers": ["REDACTED"],
+    "summaries": [
+        { "name": "Paid Out", "total": 2684.1 },
+        { "name": "Paid In", "total": 2180.4 }
+    ],
+    "accounts": [
+        {
+            "number": "REDACTED",
+            "iban_number": "REDACTED",
+            "beginning_balance": 1803.9,
+            "ending_balance": 300.2,
+            "summaries": [
+                { "name": "Paid Out", "total": 2684.1 },
+                { "name": "Paid In", "total": 2180.4 }
+            ],
+            "transactions": [
+                {
+                    "order": 0,
+                    "balance": 1803.9,
+                    "card_number": null,
+                    "credit_amount": null,
+                    "debit_amount": 190.4,
+                    "date": "2013-10-22",
+                    "posted_date": null,
+                    "description": "PAY IN 650274051211-CHB\nCALL REF. NO. 3442, FROM",
+                    "category": "Insurance",
+                    "vendor": null,
+                    "transaction_id": null,
+                    "text": "22 Oct 2013 AUTOMATED PAY IN 650274051211-CHB ..."
+                }
+            ]
+        }
+    ],
+    "meta": {
+        "external_id": null,
+        "model": "1.51.00",
+        "duplicates": [],
+        "tags": [],
+        "pages": [{ "ocr_score": 0.962, "width": 1275, "height": 1650 }]
+    }
+}

@@ -1,0 +1,108 @@
+[
+    { "name": "id", "type": "uinteger", "label": "Receipt ID" },
+    { "name": "document_type", "type": "text", "label": "Document Type" },
+    { "name": "document_reference_number", "type": "text", "label": "Reference Number" },
+    { "name": "invoice_number", "type": "text", "label": "Invoice Number" },
+    { "name": "purchase_order_number", "type": "text", "label": "Purchase Order Number" },
+    { "name": "tracking_number", "type": "text", "label": "Tracking Number" },
+    { "name": "account_number", "type": "text", "label": "Account Number" },
+    { "name": "category", "type": "text", "label": "Category" },
+    { "name": "country_code", "type": "text", "label": "Country Code" },
+    { "name": "currency_code", "type": "text", "label": "Currency Code" },
+    { "name": "exch_rate", "type": "number", "label": "Exchange Rate" },
+    { "name": "date", "type": "date", "label": "Receipt Date" },
+    { "name": "order_date", "type": "date", "label": "Order Date" },
+    { "name": "service_start_date", "type": "date", "label": "Service Start Date" },
+    { "name": "service_end_date", "type": "date", "label": "Service End Date" },
+    { "name": "created_date", "type": "date", "label": "Created Date" },
+    { "name": "subtotal", "type": "number", "label": "Subtotal" },
+    { "name": "tax", "type": "number", "label": "Tax" },
+    { "name": "tip", "type": "number", "label": "Tip" },
+    { "name": "discount", "type": "number", "label": "Discount" },
+    { "name": "shipping", "type": "number", "label": "Shipping" },
+    { "name": "total", "type": "number", "label": "Total" },
+    { "name": "balance", "type": "number", "label": "Balance" },
+    { "name": "total_quantity", "type": "number", "label": "Total Quantity" },
+    { "name": "total_pages", "type": "uinteger", "label": "Total Pages" },
+    { "name": "model", "type": "text", "label": "Veryfi Model Version" },
+    { "name": "img_url", "type": "url", "label": "Image URL" },
+    { "name": "img_thumbnail_url", "type": "url", "label": "Thumbnail URL" },
+    { "name": "img_file_name", "type": "text", "label": "Original File Name" },
+    { "name": "pdf_url", "type": "url", "label": "PDF URL" },
+    { "name": "is_document", "type": "boolean", "label": "Is Document" },
+    {
+        "name": "vendor",
+        "type": "collection",
+        "label": "Vendor",
+        "spec": [
+            { "name": "name", "type": "text", "label": "Vendor Name" },
+            { "name": "raw_name", "type": "text", "label": "Vendor Name (raw)" },
+            { "name": "address", "type": "text", "label": "Vendor Address" },
+            { "name": "raw_address", "type": "text", "label": "Vendor Address (raw)" },
+            { "name": "phone_number", "type": "text", "label": "Vendor Phone" },
+            { "name": "fax_number", "type": "text", "label": "Vendor Fax" },
+            { "name": "email", "type": "text", "label": "Vendor Email" },
+            { "name": "web", "type": "url", "label": "Vendor Website" },
+            { "name": "logo", "type": "url", "label": "Vendor Logo" },
+            { "name": "logo_name", "type": "text", "label": "Vendor Logo Name" },
+            { "name": "category", "type": "text", "label": "Vendor Category" },
+            { "name": "type", "type": "text", "label": "Vendor Type" },
+            { "name": "country_code", "type": "text", "label": "Vendor Country Code" },
+            { "name": "vat_number", "type": "text", "label": "Vendor VAT Number" },
+            { "name": "abn_number", "type": "text", "label": "Vendor ABN Number" },
+            { "name": "account_number", "type": "text", "label": "Vendor Account Number" },
+            { "name": "account_currency", "type": "text", "label": "Vendor Account Currency" }
+        ]
+    },
+    {
+        "name": "bill_to",
+        "type": "collection",
+        "label": "Bill To",
+        "spec": [
+            { "name": "name", "type": "text", "label": "Bill To Name" },
+            { "name": "address", "type": "text", "label": "Bill To Address" },
+            { "name": "email", "type": "text", "label": "Bill To Email" },
+            { "name": "phone_number", "type": "text", "label": "Bill To Phone" },
+            { "name": "vat_number", "type": "text", "label": "Bill To VAT Number" }
+        ]
+    },
+    {
+        "name": "ship_to",
+        "type": "collection",
+        "label": "Ship To",
+        "spec": [
+            { "name": "name", "type": "text", "label": "Ship To Name" },
+            { "name": "address", "type": "text", "label": "Ship To Address" }
+        ]
+    },
+    {
+        "name": "line_items",
+        "type": "array",
+        "label": "Line Items",
+        "spec": [
+            { "name": "id", "type": "uinteger", "label": "Line Item ID" },
+            { "name": "order", "type": "uinteger", "label": "Order" },
+            { "name": "description", "type": "text", "label": "Description" },
+            { "name": "sku", "type": "text", "label": "SKU" },
+            { "name": "category", "type": "text", "label": "Category" },
+            { "name": "quantity", "type": "number", "label": "Quantity" },
+            { "name": "price", "type": "number", "label": "Unit Price" },
+            { "name": "discount", "type": "number", "label": "Discount" },
+            { "name": "tax", "type": "number", "label": "Tax" },
+            { "name": "total", "type": "number", "label": "Total" }
+        ]
+    },
+    {
+        "name": "tax_lines",
+        "type": "array",
+        "label": "Tax Lines",
+        "spec": [
+            { "name": "name", "type": "text", "label": "Tax Name" },
+            { "name": "rate", "type": "number", "label": "Tax Rate" },
+            { "name": "total", "type": "number", "label": "Tax Total" }
+        ]
+    },
+    { "name": "barcodes", "type": "array", "label": "Barcodes", "spec": { "type": "text" } },
+    { "name": "tags", "type": "array", "label": "Tags", "spec": { "type": "text" } },
+    { "name": "vendors", "type": "array", "label": "Candidate Vendor Names", "spec": { "type": "text" } }
+]

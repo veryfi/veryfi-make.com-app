@@ -1,0 +1,40 @@
+{
+    "baseUrl": "https://api.veryfi.com",
+    "headers": {
+        "CLIENT-ID": "{{connection.clientId}}",
+        "Authorization": "apikey {{connection.username}}:{{connection.apiKey}}",
+        "Accept": "application/json"
+    },
+    "response": {
+        "valid": "{{statusCode >= 200 && statusCode < 300}}",
+        "error": {
+            "401": {
+                "type": "ConnectionError",
+                "message": "[401] Invalid Veryfi credentials. Please reconnect."
+            },
+            "403": {
+                "type": "ConnectionError",
+                "message": "[403] Veryfi rejected the request. Check that your CLIENT-ID, USERNAME, and API KEY are correct and that your account has access to this endpoint."
+            },
+            "404": {
+                "type": "DataError",
+                "message": "[404] Resource not found."
+            },
+            "422": {
+                "type": "DataError",
+                "message": "[422] {{ifempty(body.error, body.message)}}"
+            },
+            "429": {
+                "type": "RateLimitError",
+                "message": "[429] Veryfi rate limit hit. Try again later."
+            },
+            "message": "[{{statusCode}}] {{ifempty(body.error, ifempty(body.message, 'Veryfi request failed.'))}}"
+        }
+    },
+    "log": {
+        "sanitize": [
+            "request.headers.authorization",
+            "request.headers.client-id"
+        ]
+    }
+}

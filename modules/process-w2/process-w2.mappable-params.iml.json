@@ -1,0 +1,26 @@
+[
+    {
+        "name": "file_name",
+        "type": "filename",
+        "label": "File name",
+        "help": "Optional file name. Auto-mapped from upstream file modules.",
+        "semantic": "file:name",
+        "required": false
+    },
+    {
+        "name": "file_data",
+        "type": "buffer",
+        "label": "File",
+        "help": "The W-2 to extract (PDF, JPEG, PNG, TIFF). **Reminder: W-2 forms contain Sensitive Personal Data including SSN; route them through scenarios you are authorized to operate.**",
+        "semantic": "file:data",
+        "required": true
+    },
+    {
+        "name": "confidence_details",
+        "type": "boolean",
+        "label": "Confidence Details",
+        "help": "If enabled, Veryfi returns each extracted field as `{ value, score, ocr_score }`. Use the `transformConfidence(...)` IML helper to flatten if needed.",
+        "required": false,
+        "default": false
+    }
+]

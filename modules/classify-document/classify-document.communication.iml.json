@@ -1,0 +1,15 @@
+{
+    "url": "/api/v8/partner/classify/",
+    "method": "POST",
+    "headers": {
+        "Content-Type": "application/json"
+    },
+    "body": {
+        "file_name": "{{ifempty(parameters.file_name, undefined)}}",
+        "file_data": "{{base64(parameters.file_data)}}",
+        "document_types": "{{ifempty(parameters.document_types, undefined)}}"
+    },
+    "response": {
+        "output": "{{body}}"
+    }
+}

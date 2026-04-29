@@ -1,0 +1,28 @@
+{
+    "id": 6617710,
+    "external_id": null,
+    "created_date": "2025-08-01 21:40:36",
+    "updated_date": "2025-08-01 21:40:36",
+    "blueprint_name": "us_driver_license",
+    "template_name": "us_driver_license",
+    "first_name": "Sample",
+    "last_name": "Driver",
+    "address": "123 Sample Street, Anytown, CA 90000",
+    "birth_date": "1970-01-01",
+    "expiration_date": "2014-08-31",
+    "issue_date": "2009-08-31",
+    "license_class": "C",
+    "license_number": "REDACTED",
+    "sex": "F",
+    "state": "California",
+    "eyes_color": "BRN",
+    "height": "5'-05\"",
+    "weight": "125 lb",
+    "img_thumbnail_url": "https://scdn.veryfi.com/other-documents/.../thumbnail.jpg",
+    "pdf_url": "https://scdn.veryfi.com/other-documents/.../driver_license.pdf",
+    "meta": {
+        "external_id": null,
+        "tags": [],
+        "pages": [{ "ocr_score": 0.931, "width": 602, "height": 385 }]
+    }
+}

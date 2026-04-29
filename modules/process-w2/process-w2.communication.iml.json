@@ -1,0 +1,15 @@
+{
+    "url": "/api/v8/partner/w2s/",
+    "method": "POST",
+    "headers": {
+        "Content-Type": "application/json"
+    },
+    "body": {
+        "file_name": "{{ifempty(parameters.file_name, undefined)}}",
+        "file_data": "{{base64(parameters.file_data)}}",
+        "confidence_details": "{{ifempty(parameters.confidence_details, undefined)}}"
+    },
+    "response": {
+        "output": "{{body}}"
+    }
+}

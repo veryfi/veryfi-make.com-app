@@ -1,0 +1,100 @@
+[
+    { "name": "id", "type": "uinteger", "label": "Statement ID" },
+    { "name": "external_id", "type": "text", "label": "External ID" },
+    { "name": "created_date", "type": "date", "label": "Created Date" },
+    { "name": "updated_date", "type": "date", "label": "Updated Date" },
+    { "name": "account_holder_address", "type": "text", "label": "Account Holder Address" },
+    { "name": "account_holder_name", "type": "text", "label": "Account Holder Name" },
+    { "name": "account_number", "type": "text", "label": "Account Number" },
+    { "name": "account_type", "type": "text", "label": "Account Type" },
+    { "name": "account_vat_number", "type": "text", "label": "Account VAT Number" },
+    { "name": "bank_address", "type": "text", "label": "Bank Address" },
+    { "name": "bank_name", "type": "text", "label": "Bank Name" },
+    { "name": "bank_vat_number", "type": "text", "label": "Bank VAT Number" },
+    { "name": "bank_website", "type": "url", "label": "Bank Website" },
+    { "name": "beginning_balance", "type": "number", "label": "Beginning Balance" },
+    { "name": "ending_balance", "type": "number", "label": "Ending Balance" },
+    { "name": "currency_code", "type": "text", "label": "Currency Code" },
+    { "name": "due_date", "type": "date", "label": "Payment Due Date" },
+    { "name": "iban_number", "type": "text", "label": "IBAN" },
+    { "name": "minimum_due", "type": "number", "label": "Minimum Amount Due" },
+    { "name": "period_start_date", "type": "date", "label": "Period Start Date" },
+    { "name": "period_end_date", "type": "date", "label": "Period End Date" },
+    { "name": "routing_number", "type": "text", "label": "Routing Number" },
+    { "name": "statement_date", "type": "date", "label": "Statement Date" },
+    { "name": "statement_number", "type": "text", "label": "Statement Number" },
+    { "name": "swift", "type": "text", "label": "SWIFT" },
+    { "name": "img_thumbnail_url", "type": "url", "label": "Thumbnail URL" },
+    { "name": "pdf_url", "type": "url", "label": "PDF URL" },
+    { "name": "account_numbers", "type": "array", "label": "All Account Numbers", "spec": { "type": "text" } },
+    { "name": "routing_numbers", "type": "array", "label": "All Routing Numbers", "spec": { "type": "text" } },
+    {
+        "name": "summaries",
+        "type": "array",
+        "label": "Summaries",
+        "spec": [
+            { "name": "name", "type": "text", "label": "Summary Name" },
+            { "name": "total", "type": "number", "label": "Summary Total" }
+        ]
+    },
+    {
+        "name": "accounts",
+        "type": "array",
+        "label": "Accounts",
+        "spec": [
+            { "name": "number", "type": "text", "label": "Account Number" },
+            { "name": "iban_number", "type": "text", "label": "IBAN" },
+            { "name": "beginning_balance", "type": "number", "label": "Beginning Balance" },
+            { "name": "ending_balance", "type": "number", "label": "Ending Balance" },
+            {
+                "name": "summaries",
+                "type": "array",
+                "label": "Summaries",
+                "spec": [
+                    { "name": "name", "type": "text", "label": "Summary Name" },
+                    { "name": "total", "type": "number", "label": "Summary Total" }
+                ]
+            },
+            {
+                "name": "transactions",
+                "type": "array",
+                "label": "Transactions",
+                "spec": [
+                    { "name": "order", "type": "uinteger", "label": "Order" },
+                    { "name": "balance", "type": "number", "label": "Running Balance" },
+                    { "name": "card_number", "type": "text", "label": "Card Number" },
+                    { "name": "credit_amount", "type": "number", "label": "Credit Amount" },
+                    { "name": "debit_amount", "type": "number", "label": "Debit Amount" },
+                    { "name": "date", "type": "date", "label": "Transaction Date" },
+                    { "name": "posted_date", "type": "date", "label": "Posted Date" },
+                    { "name": "description", "type": "text", "label": "Description" },
+                    { "name": "category", "type": "text", "label": "Category" },
+                    { "name": "vendor", "type": "text", "label": "Vendor" },
+                    { "name": "transaction_id", "type": "text", "label": "Transaction ID" },
+                    { "name": "text", "type": "text", "label": "Raw OCR Text" }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "meta",
+        "type": "collection",
+        "label": "Meta",
+        "spec": [
+            { "name": "external_id", "type": "text", "label": "External ID" },
+            { "name": "model", "type": "text", "label": "Veryfi Model Version" },
+            { "name": "duplicates", "type": "array", "label": "Duplicates", "spec": { "type": "any" } },
+            { "name": "tags", "type": "array", "label": "Tags", "spec": { "type": "any" } },
+            {
+                "name": "pages",
+                "type": "array",
+                "label": "Pages",
+                "spec": [
+                    { "name": "ocr_score", "type": "number", "label": "Page OCR Score" },
+                    { "name": "width", "type": "uinteger", "label": "Width" },
+                    { "name": "height", "type": "uinteger", "label": "Height" }
+                ]
+            }
+        ]
+    }
+]
