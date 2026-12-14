@@ -11,15 +11,15 @@
         "name": "username",
         "type": "text",
         "label": "Username",
-        "help": "Your Veryfi **USERNAME**. This is only used in the Veryfi authorization header (not as a domain). Find it on the [Keys page](https://app.veryfi.com/api/settings/keys/).",
-        "required": true,
+        "help": "Only needed for legacy API keys. Leave empty if your API key starts with `vrfk_` (client-scoped key, recommended). For a legacy key, enter your Veryfi **USERNAME** from the [Keys page](https://app.veryfi.com/api/settings/keys/); it is only used in the authorization header.",
+        "required": false,
         "editable": true
     },
     {
         "name": "apiKey",
         "type": "password",
         "label": "API Key",
-        "help": "Your Veryfi **API KEY**. Find it on the [Keys page](https://app.veryfi.com/api/settings/keys/). Stored encrypted by Make and never logged.",
+        "help": "Your Veryfi **API KEY** from the [Keys page](https://app.veryfi.com/api/settings/keys/). Client-scoped keys start with `vrfk_` and are recommended: they are sent as `Authorization: Bearer <key>` and need no username. Legacy keys are sent as `apikey <username>:<key>` and need the Username field. Stored encrypted by Make and never logged.",
         "required": true,
         "editable": true
     }

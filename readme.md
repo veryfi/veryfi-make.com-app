@@ -10,9 +10,17 @@ To use this app you need a Veryfi account and an API key.
 
 1. Sign in to [Veryfi](https://app.veryfi.com).
 2. Go to **Settings → Keys** ([app.veryfi.com/api/settings/keys](https://app.veryfi.com/api/settings/keys/)).
-3. Copy your **CLIENT ID**, **USERNAME**, and **API KEY**.
+3. Copy your **CLIENT ID** and **API KEY**.
 4. In Make, add any Veryfi module to a scenario and click **Create a connection**.
-5. Paste the three values and save. Make will validate the credentials against `https://api.veryfi.com/api/v8/partner/documents/schema/`.
+5. Paste the values and save. Make will validate the credentials against `https://api.veryfi.com/api/v8/partner/documents/schema/`.
+
+### Client-scoped keys (recommended)
+
+API keys that start with `vrfk_` are client-scoped keys. Enter the **Client ID** and **API Key** and leave **Username** empty: the app sends `Authorization: Bearer <key>` together with the `CLIENT-ID` header.
+
+### Legacy keys
+
+API keys that don't start with `vrfk_` keep working. Also fill in **Username** (the **USERNAME** from the Keys page): the app sends `Authorization: apikey <username>:<key>`.
 
 Make stores your API key encrypted, and both auth headers are masked in scenario logs.
 

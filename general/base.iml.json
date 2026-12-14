@@ -2,7 +2,7 @@
     "baseUrl": "https://api.veryfi.com",
     "headers": {
         "CLIENT-ID": "{{connection.clientId}}",
-        "Authorization": "apikey {{connection.username}}:{{connection.apiKey}}",
+        "Authorization": "{{if(indexOf(connection.apiKey, 'vrfk_') == 0, 'Bearer ' + connection.apiKey, 'apikey ' + connection.username + ':' + connection.apiKey)}}",
         "Accept": "application/json"
     },
     "response": {
@@ -14,7 +14,7 @@
             },
             "403": {
                 "type": "ConnectionError",
-                "message": "[403] Veryfi rejected the request. Check that your CLIENT-ID, USERNAME, and API KEY are correct and that your account has access to this endpoint."
+                "message": "[403] Veryfi rejected the request. Check that your CLIENT ID and API KEY (plus USERNAME for legacy keys) are correct and that your account has access to this endpoint."
             },
             "404": {
                 "type": "DataError",
