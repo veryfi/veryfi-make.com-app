@@ -50,9 +50,16 @@ Veryfi credentials live on the [Keys page](https://app.veryfi.com/api/settings/k
 
 | Make field | Veryfi field | Header sent |
 |------------|--------------|-------------|
-| Client ID  | `CLIENT ID`  | `CLIENT-ID: <client_id>` |
-| Username   | `USERNAME`   | `Authorization: apikey <username>:<api_key>` |
-| API Key    | `API KEY`    | (used in `Authorization`, masked in logs) |
+| Client ID  | `CLIENT ID`  | `CLIENT-ID: <client_id>` (always required) |
+| Username   | `USERNAME`   | Optional; only used with legacy keys |
+| API Key    | `API KEY`    | `Authorization` (masked in logs) |
+
+The `Authorization` header depends on the key type (see `general/base.iml.json` and `connections/veryfi/veryfi.communication.iml.json`):
+
+- **Client-scoped keys (recommended)** start with `vrfk_` and are sent as `Authorization: Bearer <api_key>`. No username needed.
+- **Legacy keys** (anything else) are sent as `Authorization: apikey <username>:<api_key>` and need the Username field.
+
+The IML expression is `if(indexOf(apiKey, 'vrfk_') == 0, 'Bearer ' + apiKey, 'apikey ' + username + ':' + apiKey)` (IML has no `startsWith`).
 
 The connection's validation step calls `GET https://api.veryfi.com/api/v8/partner/documents/schema/`, which requires valid credentials. Both auth headers are listed in `base.imljson`'s `log.sanitize` block, so they are masked in Make DevTool / scenario logs.
 
@@ -89,10 +96,10 @@ Make.com private apps are tested by adding the module to a real scenario in your
 
 1. After deploying, log into Make.
 2. Create a new scenario, add a `Veryfi: Extract Data From Invoice` module (it will show a `Private` tag).
-3. Click `Create a connection`, enter your Veryfi `Client ID`, `Username`, and `API Key`.
+3. Click `Create a connection`, enter your Veryfi `Client ID` and `API Key` (plus `Username` for a legacy key). Test once with a `vrfk_` key and once with a legacy key.
 4. Drop a sample invoice into a `Download a file` upstream module (HTTP, Google Drive, etc.) and map its file output into the Veryfi module.
 5. Click **Run once** and inspect the bundle.
-6. Open Make DevTool to verify that `CLIENT-ID` and `Authorization` headers are sanitized in the request log (required for app review).
+6. Open Make DevTool to verify the `Authorization` scheme (`Bearer` for `vrfk_` keys, `apikey` for legacy) and that `CLIENT-ID` and `Authorization` headers are sanitized in the request log (required for app review).
 
 The custom IML function ships with Mocha-style tests in [`functions/transformConfidence/test.js`](functions/transformConfidence/test.js). Make's editor runs them automatically when the function is saved; they can also be run locally via the IML test feature in the VS Code extension.
 
